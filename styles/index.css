@@ -1,0 +1,37 @@
+h2 {
+    font-family:serif;
+    font-size: 30px;
+    color: red;
+    text-align: center;
+}
+.copyright {
+    font-family: Arial, sans-serif;
+    font-size: 0.8em;
+    color: maroon;
+}
+a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    color: black;
+}
+i {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    color: black;
+}
+h1 {
+    font-family:fantasy;
+    font-size: 70px;
+    font-weight: 200;
+    color: goldenrod;
+    text-align: center;
+}
+nav {
+    background-color: rgba(135, 207, 235, 0.203);
+    padding: 10px;
+    text-align: center;
+}
+body {
+    background-color: whitesmoke;
+
+}
